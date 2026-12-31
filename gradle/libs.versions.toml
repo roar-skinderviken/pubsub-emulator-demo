@@ -6,7 +6,7 @@ devtools-ksp-version = "2.3.9"
 graalvm-native-version = "1.1.0"
 docker-remote-api-version = "10.0.0"
 micronaut-platform-version = "5.2.11"
-micronaut-application-version = "5.0.0"
+micronaut-application-version = "5.1.0"
 testcontainers-gcloud-version = "1.21.4"
 
 [libraries]
