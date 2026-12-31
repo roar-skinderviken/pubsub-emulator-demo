@@ -1,6 +1,7 @@
 plugins {
     java
     id("groovy")
+    id("pubsub.micronaut-conventions")
 }
 
 application {
@@ -8,7 +9,7 @@ application {
 }
 
 java {
-    toolchain { languageVersion = JavaLanguageVersion.of(21) }
+    toolchain { languageVersion = JavaLanguageVersion.of(25) }
 }
 
 micronaut {

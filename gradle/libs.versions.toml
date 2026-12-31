@@ -2,9 +2,11 @@
 kotlin-version = "2.3.21"
 kotest-version = "6.1.11"
 mockk-version = "1.14.11"
-devtools-ksp-version = "2.3.7"
-micronaut-platform-version = "4.10.13"
-micronaut-application-version = "4.6.2"
+devtools-ksp-version = "2.3.9"
+graalvm-native-version = "1.1.0"
+docker-remote-api-version = "10.0.0"
+micronaut-platform-version = "5.0.1"
+micronaut-application-version = "5.0.0"
 testcontainers-gcloud-version = "1.21.4"
 
 [libraries]
@@ -20,3 +22,5 @@ testcontainers-gcloud = { module = "org.testcontainers:gcloud", version.ref = "t
 kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin-version" }
 micronaut-application = { id = "io.micronaut.application", version.ref = "micronaut-application-version" }
 devtools-ksp = { id = "com.google.devtools.ksp", version.ref = "devtools-ksp-version" }
+graalvm = { id = "org.graalvm.buildtools.native", version.ref = "graalvm-native-version" }
+docker-remote-api = { id = "com.bmuschko.docker-remote-api", version.ref = "docker-remote-api-version" }

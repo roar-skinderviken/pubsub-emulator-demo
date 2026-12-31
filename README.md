@@ -1,7 +1,9 @@
 # pubsub-emulator-demo
-A Micronaut 4.x app demonstrating pubsub emulator with testcontainers. Examples for both Spock and Kotest. 
+A Micronaut 5.x app demonstrating pubsub emulator with testcontainers. Examples for both Spock and Kotest.
 
 #### Running PubSubIntegrationTests
+Requires Java 25 and Docker.
+
 Run
 ```shell
 ./gradlew clean check
@@ -15,7 +17,6 @@ DemoListenerWithAck received message-id: 3 Message: Hello World 3
 DemoListenerWithAck received message-id: 1 Message: Hello World 1
 DemoListenerWithAck received message-id: 5 Message: Hello World 5
 ```
-
 
 
 

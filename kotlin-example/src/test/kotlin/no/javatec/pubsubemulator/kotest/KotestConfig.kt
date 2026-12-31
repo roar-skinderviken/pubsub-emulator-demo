@@ -11,7 +11,7 @@ import no.javatec.pubsubemulator.kotest.pubsub.testinfra.TopicAndSubscriptionGen
 
 @Suppress("unused")
 object KotestConfig : AbstractProjectConfig() {
-    override fun extensions(): List<Extension> = listOf(MicronautKotest5Extension)
+    override val extensions: List<Extension> = listOf(MicronautKotest5Extension)
 
     private val log = loggerFor<KotestConfig>()
 

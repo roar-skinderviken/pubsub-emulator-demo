@@ -10,7 +10,6 @@ import java.util.concurrent.atomic.AtomicInteger
 @PubSubListener
 @Requires(notEnv = [PUBSUB_CONFIG])
 class RandomLatencyTestListener {
-
     /**
      * Message counter for integration tests.
      */
@@ -19,10 +18,9 @@ class RandomLatencyTestListener {
     @Suppress("unused")
     @Subscription($$"${pubsub.subscription}")
     fun onMessageReceived(message: SampleReturnMessage) {
-
         println("$message start")
 
-        /** emulate message processing random latency */
+        // emulate message processing random latency
         Thread.sleep((20..100L).random())
 
         println("$message end")

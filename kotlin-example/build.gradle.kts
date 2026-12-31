@@ -1,13 +1,19 @@
+plugins {
+    alias(libs.plugins.kotlin.jvm)
+    alias(libs.plugins.devtools.ksp)
+    id("pubsub.micronaut-conventions")
+}
 application {
     mainClass = "no.javatec.pubsubemulator.kotest.ApplicationKt"
 }
 
 kotlin {
-    jvmToolchain(21)
+    jvmToolchain(25)
 }
 
 dependencies {
     testImplementation("io.micronaut.test:micronaut-test-kotest5")
+    testImplementation(kotlin("test"))
 }
 
 micronaut {
@@ -22,7 +28,7 @@ tasks.test {
         "-Xshare:off",
         "-XX:+EnableDynamicAgentLoading",
         "-Dkotest.framework.classpath.scanning.autoscan.disable=true",
-        "-Dkotest.framework.config.fqn=no.javatec.pubsubemulator.kotest.KotestConfig"
+        "-Dkotest.framework.config.fqn=no.javatec.pubsubemulator.kotest.KotestConfig",
     )
     useJUnitPlatform()
 }
