@@ -2,7 +2,7 @@
 kotlin-version = "2.3.21"
 kotest-version = "6.1.11"
 mockk-version = "1.14.11"
-devtools-ksp-version = "2.3.9"
+devtools-ksp-version = "2.3.16"
 graalvm-native-version = "1.1.0"
 docker-remote-api-version = "10.0.0"
 micronaut-platform-version = "5.2.11"
