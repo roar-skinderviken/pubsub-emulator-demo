@@ -2,6 +2,7 @@ import io.micronaut.gradle.MicronautExtension
 import org.gradle.api.artifacts.VersionCatalogsExtension
 
 plugins {
+    java
     id("io.micronaut.application")
 }
 
@@ -20,11 +21,11 @@ configure<MicronautExtension> {
 }
 
 dependencies {
-    add("runtimeOnly", "org.yaml:snakeyaml")
-    add("implementation", "io.micronaut.serde:micronaut-serde-jackson")
-    add("implementation", "io.micronaut:micronaut-http-server-netty")
-    add("implementation", "io.micronaut.gcp:micronaut-gcp-pubsub")
+    runtimeOnly(catalog.findLibrary("snakeyaml").get())
+    implementation(catalog.findLibrary("micronaut-serde-jackson").get())
+    implementation(catalog.findLibrary("micronaut-http-server-netty").get())
+    implementation(catalog.findLibrary("micronaut-gcp-pubsub").get())
 
-    add("testImplementation", "io.micronaut:micronaut-http-client")
-    add("testImplementation", catalog.findLibrary("testcontainers-gcloud").get())
+    testImplementation(catalog.findLibrary("micronaut-http-client").get())
+    testImplementation(catalog.findLibrary("testcontainers-gcloud").get())
 }

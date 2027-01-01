@@ -11,6 +11,11 @@ testcontainers-gcloud-version = "1.21.4"
 
 [libraries]
 micronaut-platform = { module = "io.micronaut.platform:micronaut-parent", version.ref = "micronaut-platform-version" }
+snakeyaml = { module = "org.yaml:snakeyaml" }
+micronaut-serde-jackson = { module = "io.micronaut.serde:micronaut-serde-jackson" }
+micronaut-http-server-netty = { module = "io.micronaut:micronaut-http-server-netty" }
+micronaut-gcp-pubsub = { module = "io.micronaut.gcp:micronaut-gcp-pubsub" }
+micronaut-http-client = { module = "io.micronaut:micronaut-http-client" }
 
 # test
 kotest-runner-junit5 = { module = "io.kotest:kotest-runner-junit5-jvm", version.ref = "kotest-version" }
